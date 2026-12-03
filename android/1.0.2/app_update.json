@@ -1,0 +1,130 @@
+{
+  "title": "有新版本啦",
+  "message": "1. 修复Android10+权限问题\n2. 样式等优化",
+  "version_name": "1.0.2",
+  "version_code": 10002,
+  "force": false,
+  "show_update_prompt": true,
+  "android": {
+    "official": {
+      "universe": {
+        "md5": "21427f6905b5f1f6f11b1b51f76ea379",
+        "size": 169747071,
+        "url": [
+          "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk"
+        ],
+        "parts": [
+          {
+            "index": 0,
+            "size": 18874368,
+            "md5": "a09b7d228e4522673a1fcd5d94fb27be",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.1"
+          },
+          {
+            "index": 1,
+            "size": 18874368,
+            "md5": "f40512a588f91c19e555f001eb44e40d",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.2"
+          },
+          {
+            "index": 2,
+            "size": 18874368,
+            "md5": "c57b981e3d730cbd4ca47ed639c29e68",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.3"
+          },
+          {
+            "index": 3,
+            "size": 18874368,
+            "md5": "15e8884b5633b3fb695ae96433bdd551",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.4"
+          },
+          {
+            "index": 4,
+            "size": 18874368,
+            "md5": "4b2810963d3d33b8d0a630b6f4f3eaa7",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.5"
+          },
+          {
+            "index": 5,
+            "size": 18874368,
+            "md5": "d5f54d5dc6db998094945738da6f9126",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.6"
+          },
+          {
+            "index": 6,
+            "size": 18874368,
+            "md5": "ecc05233b7509150056204c32fea1acf",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.7"
+          },
+          {
+            "index": 7,
+            "size": 18874368,
+            "md5": "3e9c74b1d0e66920895ac4ae530fdc77",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.8"
+          },
+          {
+            "index": 8,
+            "size": 18752127,
+            "md5": "95bdc1803c0a9fa083f66c432b62b698",
+            "url": "/android/1.0.2/official/universe/app-official-release-v1.0.2-10002-20261202211239-universal.apk.part.9"
+          }
+        ]
+      },
+      "market": {},
+      "arm64": {
+        "md5": "f83399b4a355d1d7016010781c055e90",
+        "size": 53643249,
+        "url": [
+          "/android/1.0.2/official/arm64/app-official-release-v1.0.2-10002-20261202211239-arm64-v8a.apk"
+        ],
+        "parts": [
+          {
+            "index": 0,
+            "size": 18874368,
+            "md5": "a09b7d228e4522673a1fcd5d94fb27be",
+            "url": "/android/1.0.2/official/arm64/app-official-release-v1.0.2-10002-20261202211239-arm64-v8a.apk.part.1"
+          },
+          {
+            "index": 1,
+            "size": 18874368,
+            "md5": "f40512a588f91c19e555f001eb44e40d",
+            "url": "/android/1.0.2/official/arm64/app-official-release-v1.0.2-10002-20261202211239-arm64-v8a.apk.part.2"
+          },
+          {
+            "index": 2,
+            "size": 15894513,
+            "md5": "c61008c050cbc3b4639c23c5e7c68ba4",
+            "url": "/android/1.0.2/official/arm64/app-official-release-v1.0.2-10002-20261202211239-arm64-v8a.apk.part.3"
+          }
+        ]
+      },
+      "arm32": {
+        "md5": "1133826588bee9f04a6b0618f21eab4c",
+        "size": 47954949,
+        "url": [
+          "/android/1.0.2/official/arm32/app-official-release-v1.0.2-10002-20261202211239-armeabi-v7a.apk"
+        ],
+        "parts": [
+          {
+            "index": 0,
+            "size": 18874368,
+            "md5": "91b8ea272d790c439a769ae6a7eeca37",
+            "url": "/android/1.0.2/official/arm32/app-official-release-v1.0.2-10002-20261202211239-armeabi-v7a.apk.part.1"
+          },
+          {
+            "index": 1,
+            "size": 18874368,
+            "md5": "6d2832a76dbfdefabf0b9b61507f0d6e",
+            "url": "/android/1.0.2/official/arm32/app-official-release-v1.0.2-10002-20261202211239-armeabi-v7a.apk.part.2"
+          },
+          {
+            "index": 2,
+            "size": 10206213,
+            "md5": "cb0870128d5b1f4cb6f80e53cb5b94dd",
+            "url": "/android/1.0.2/official/arm32/app-official-release-v1.0.2-10002-20261202211239-armeabi-v7a.apk.part.3"
+          }
+        ]
+      }
+    }
+  }
+}
